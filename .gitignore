@@ -1,0 +1,30 @@
+﻿# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Generated data, databases and reports
+data/
+logs/
+*.log
+
+# Preserve empty folders
+!data/**/.gitkeep
+!logs/.gitkeep
+
+# IDE and operating system
+.DS_Store
+.idea/
+.vscode/
