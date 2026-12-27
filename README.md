@@ -510,6 +510,29 @@ MeterGuard is currently a local, AWS-inspired implementation designed to demonst
 
 The local queue, notification service, scheduler, event ingestion, and workflow orchestration simulate selected cloud-service behaviors. They should not be interpreted as production AWS integrations.
 
+
+
+## Project Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/01-dashboard-overview.png)
+
+### 2. Usage Analytics
+![Usage Analytics](screenshots/02-usage-analytics.png)
+
+### 3. Plan Revenue Analytics
+![Plan Revenue Analytics](screenshots/03-plan-revenue-analytics.png)
+
+### 4. Customer Billing
+![Customer Billing](screenshots/04-customer-billing.png)
+
+### 5. Billing Reconciliation
+![Billing Reconciliation](screenshots/05-billing-reconciliation.png)
+
+### 6. REST API Documentation
+![REST API Documentation](screenshots/06-api-documentation.png)
+
+
 ---
 
 ## Author
